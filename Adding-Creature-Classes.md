@@ -14,26 +14,26 @@
 3. Then add your creature constructor to the function _addRandomCreature_ in _CreatureManager.cpp_. 
 Like so:
 
-    void CreatureManager::addRandomCreature(){
-        int creature = randInt( mClasses.size() );
+        void CreatureManager::addRandomCreature(){
+            int creature = randInt( mClasses.size() );
     
-        switch (creature) {
-            case 0:
-                mCreatures.push_back( new TACreatureExample() );
-                break;
+            switch (creature) {
+                case 0:
+                    mCreatures.push_back( new TACreatureExample() );
+                    break;
             
-            case 1:
-                mCreatures.push_back( new AGCubus() );
-                break;
+                case 1:
+                    mCreatures.push_back( new AGCubus() );
+                    break;
 
-            // ADD YOUR CREATURE HERE
-            case 2:
-            mCreatures.push_back( new YourCreatureName() );
-            break;
+                // ADD YOUR CREATURE HERE
+                case 2:
+                    mCreatures.push_back( new YourCreatureName() );
+                    break;
 
-            default:
-                break;
+                default:
+                    break;
+            }
         }
-    }
 
 
