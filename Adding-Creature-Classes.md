@@ -1,13 +1,13 @@
 **How to add creature classes: **
 
-1. Make copy of TACreatureExample.cpp and TACreatureExample.h and change file names. Then open the cpp and header file and replace all "TACreatureExample" entries by "YourCreatureName"
+1. Make copy of _TACreatureExample.cpp_ and _TACreatureExample.h_ and change file names. Then open the cpp and header file and replace all _TACreatureExample_ entries by _YourCreatureName_
 
-2. In the CreatureManager.cpp add your creature name to the variable 'mClasses' in the CreatureManager constructor declaration. Like so:
+2. In the _CreatureManager.cpp_ add your creature name to the variable _mClasses_ in the _CreatureManager_ constructor declaration. Like so:
 `CreatureManager::CreatureManager(){
     mClasses = {"TACreatureExample", "AGCubus", "YourCreatureName"};
-}
-`
-3. Then add your creature constructor to the function 'addRandomCreature' in CreatureManager.cpp. Like so:
+}`
+
+3. Then add your creature constructor to the function _addRandomCreature_ in _CreatureManager.cpp_. Like so:
 `void CreatureManager::addRandomCreature(){
     int creature = randInt( mClasses.size() );
     
