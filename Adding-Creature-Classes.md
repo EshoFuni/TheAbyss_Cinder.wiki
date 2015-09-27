@@ -2,12 +2,17 @@
 
 1. Make copy of _TACreatureExample.cpp_ and _TACreatureExample.h_ and change file names. Then open the cpp and header file and replace all _TACreatureExample_ entries by _YourCreatureName_
 
+
 2. In the _CreatureManager.cpp_ add your creature name to the variable _mClasses_ in the _CreatureManager_ constructor declaration. Like so:
+
 `CreatureManager::CreatureManager(){
     mClasses = {"TACreatureExample", "AGCubus", "YourCreatureName"};
 }`
 
-3. Then add your creature constructor to the function _addRandomCreature_ in _CreatureManager.cpp_. Like so:
+
+3. Then add your creature constructor to the function _addRandomCreature_ in _CreatureManager.cpp_. 
+Like so:
+
 `void CreatureManager::addRandomCreature(){
     int creature = randInt( mClasses.size() );
     
