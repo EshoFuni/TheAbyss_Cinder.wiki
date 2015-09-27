@@ -13,7 +13,7 @@
 3. Then add your creature constructor to the function _addRandomCreature_ in _CreatureManager.cpp_. 
 Like so:
 
-`void CreatureManager::addRandomCreature(){
+void CreatureManager::addRandomCreature(){
     int creature = randInt( mClasses.size() );
     
     switch (creature) {
@@ -30,4 +30,3 @@ Like so:
             break;
     }
 }
-`
