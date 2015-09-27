@@ -5,9 +5,10 @@
 
 2. In the _CreatureManager.cpp_ add your creature name to the variable `mClasses` in the `CreatureManager` constructor declaration. Like so: <br>
 
-CreatureManager::CreatureManager(){
-    mClasses = {"TACreatureExample", "AGCubus", "YourCreatureName"};
-}
+    CreatureManager::CreatureManager(){
+
+        mClasses = {"TACreatureExample", "AGCubus", "YourCreatureName"};
+    }
 
 
 3. Then add your creature constructor to the function _addRandomCreature_ in _CreatureManager.cpp_. 
