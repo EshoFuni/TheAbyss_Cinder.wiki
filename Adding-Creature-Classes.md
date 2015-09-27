@@ -1,4 +1,4 @@
-### How to add creature classes\:
+### Instructions\:
 
 1. Make copy of _TACreatureExample.cpp_ and _TACreatureExample.h_ and change file names. Then open the cpp and header file and replace all `TACreatureExample` entries by `YourCreatureName`.
 
