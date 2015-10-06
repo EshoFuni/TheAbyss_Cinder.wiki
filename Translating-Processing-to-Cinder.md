@@ -5,7 +5,7 @@ NOTE: must include cinder/Rand.h
  
 - Processing PI variable : Cinder M_PI (or M_2_PI, etc...)
 
-- Processing frameCount : Cinder ???
+- Processing frameCount : Cinder app::getElapsedFrames()
 	
 - Processing translate() : Cinder ci::gl::translate()
 
